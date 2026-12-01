@@ -1,6 +1,5 @@
 # Dependency tambahan di atas image apache/airflow:3.1.0
 # (apache-airflow sudah ada di base image, jangan di-install ulang)
+# dbt TIDAK di sini: dipasang di virtualenv terpisah (lihat Dockerfile)
 apache-airflow-providers-postgres
 apache-airflow-providers-airbyte
-dbt-core
-dbt-postgres
